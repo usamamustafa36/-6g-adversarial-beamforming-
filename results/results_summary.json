@@ -1,0 +1,20 @@
+{
+  "performance_metrics": {
+    "Normal Training": 0.0001591581094544381,
+    "Under FGSM Attack": 0.0008833645260892808,
+    "Under PGD Attack": 0.0013750153593719006,
+    "Under CW Attack": 0.00016760261496528983,
+    "Adversarial Training Defense (FGSM)": 0.00023648340720683336,
+    "Adversarial Training Defense (PGD)": 0.00010457498137839139
+  },
+  "efficiency_metrics": {
+    "normal_model": {
+      "avg_inference_time_ms": 295.36778450012207,
+      "memory_usage_mb": 7010.81640625,
+      "throughput_samples_per_sec": 44669.73276157863,
+      "model_size_mb": 0.410888671875
+    },
+    "fgsm_attack": {
+      "generation_time_sec": 0.007258415222167969,
+      "samples_per_sec": 13777.112074628827,
+      "perturbation_magnitude": 
